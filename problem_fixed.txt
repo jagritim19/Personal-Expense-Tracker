@@ -1,0 +1,1 @@
+Problem fixed: CSV files opened without newline="" can produce unwanted blank lines on some Windows systems. I used newline="" in the open() calls for CSV reading and writing. I also added automatic file creation with a header when expenses.csv is missing.
